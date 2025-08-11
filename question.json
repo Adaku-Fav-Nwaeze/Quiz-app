@@ -1,0 +1,127 @@
+[
+  {
+    "question": "What is the capital of Nigeria?",
+    "options": ["Abuja", "Lagos", "Kano", "Port Harcourt"],
+    "answer": "Abuja"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Venus"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Control Program Unit", "Central Programming Unit", "Computer Power Unit"],
+    "answer": "Central Processing Unit"
+  },
+  {
+    "question": "Which gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Hydrogen", "Nitrogen"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["William Shakespeare", "Jane Austen", "Charles Dickens", "Leo Tolstoy"],
+    "answer": "William Shakespeare"
+  },
+  {
+    "question": "How many continents are there?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7"
+  },
+  {
+    "question": "What is the boiling point of water?",
+    "options": ["100°C", "90°C", "80°C", "120°C"],
+    "answer": "100°C"
+  },
+  {
+    "question": "Who discovered gravity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Nikola Tesla"],
+    "answer": "Isaac Newton"
+  },
+  {
+    "question": "Which animal is known as the King of the Jungle?",
+    "options": ["Tiger", "Elephant", "Lion", "Bear"],
+    "answer": "Lion"
+  },
+  {
+    "question": "Which ocean is the largest?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "answer": "Pacific Ocean"
+  },
+  {
+    "question": "What is the chemical symbol for water?",
+    "options": ["O2", "H2O", "CO2", "NaCl"],
+    "answer": "H2O"
+  },
+  {
+    "question": "How many states are in Nigeria?",
+    "options": ["34", "36", "37", "30"],
+    "answer": "36"
+  },
+  {
+    "question": "What is the largest planet in our solar system?",
+    "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Who was the first president of Nigeria?",
+    "options": ["Goodluck Jonathan", "Muhammadu Buhari", "Nnamdi Azikiwe", "Obasanjo"],
+    "answer": "Nnamdi Azikiwe"
+  },
+  {
+    "question": "Which language is most spoken in the world?",
+    "options": ["English", "Mandarin", "Spanish", "Arabic"],
+    "answer": "Mandarin"
+  },
+  {
+    "question": "How many bones are in the human body?",
+    "options": ["206", "205", "201", "208"],
+    "answer": "206"
+  },
+  {
+    "question": "Which African country is known for pyramids?",
+    "options": ["Ghana", "Ethiopia", "Nigeria", "Egypt"],
+    "answer": "Egypt"
+  },
+  {
+    "question": "What is the fastest land animal?",
+    "options": ["Leopard", "Tiger", "Cheetah", "Horse"],
+    "answer": "Cheetah"
+  },
+  {
+    "question": "In which year did Nigeria gain independence?",
+    "options": ["1960", "1957", "1963", "1970"],
+    "answer": "1960"
+  },
+  {
+    "question": "What is the main ingredient in bread?",
+    "options": ["Rice", "Flour", "Sugar", "Salt"],
+    "answer": "Flour"
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": ["HyperText Markup Language", "HighText Machine Language", "HyperText Markdown Language", "Home Tool Markup Language"],
+    "answer": "HyperText Markup Language"
+  },
+  {
+    "question": "Which organ pumps blood throughout the body?",
+    "options": ["Liver", "Lungs", "Heart", "Kidneys"],
+    "answer": "Heart"
+  },
+  {
+    "question": "Which country has the largest population?",
+    "options": ["India", "China", "USA", "Indonesia"],
+    "answer": "China"
+  },
+  {
+    "question": "How many colours are in a rainbow?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7"
+  },
+  {
+    "question": "Which month has 28 days (and 29 in leap years)?",
+    "options": ["February", "March", "April", "May"],
+    "answer": "February"
+  }
+]
